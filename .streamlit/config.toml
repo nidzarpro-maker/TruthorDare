@@ -1,0 +1,11 @@
+# Tema malam agar cocok dengan nuansa bulan
+[theme]
+base = "dark"
+primaryColor = "#f6f0d6"
+backgroundColor = "#0e1026"
+secondaryBackgroundColor = "#1b1e45"
+textColor = "#ecebff"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
