@@ -1,8 +1,8 @@
 # 🌙 Truth or Dare Bulan
 
 Game Truth or Dare untuk ramai-ramai, dibuat dengan **Streamlit** dan bertema bulan.
-Semua data (pemain, giliran, riwayat, soal buatan sendiri) disimpan di `st.session_state`,
-jadi **hilang saat tab ditutup**. Tidak ada database atau file eksternal.
+Data permainan disimpan di `st.session_state`. Gunakan fitur ekspor/impor JSON untuk
+menyimpan sesi di perangkat dan memulihkannya nanti; tidak ada database atau penyimpanan otomatis.
 
 ## ✨ Fitur
 
@@ -11,8 +11,10 @@ jadi **hilang saat tab ditutup**. Tidak ada database atau file eksternal.
 - Tombol **Truth** (🌝), **Dare** (🌚), atau **Acak** (✨)
 - Soal tidak berulang sampai semua soal di jenis dan level itu habis terpakai
 - Tombol **Selesai**, **Ganti soal**, dan **Lewati**
+- Efek suara bulan saat memilih soal, dengan kontrol untuk mematikannya
 - Riwayat ronde dan tombol ulangi dari awal
-- Tambah soal sendiri lewat form
+- Tambah dan hapus soal sendiri; soal duplikat ditolak
+- Simpan dan pulihkan pemain, giliran, soal, riwayat, dan pengaturan melalui JSON
 
 ## 📁 Struktur
 
@@ -44,5 +46,7 @@ Buka `http://localhost:8501`. Jika `streamlit` tidak dikenali di Windows, pakai 
 
 ## 📝 Catatan
 
-- Semua tantangan sengaja dibuat aman dan sopan. Pemain selalu boleh memakai **Lewati**.
+- Semua pemain boleh memakai **Lewati** kapan saja tanpa alasan. Jangan merekam, mengunggah, mengirim pesan, atau membagikan hal pribadi tanpa persetujuan.
+- Soal buatan sendiri sebaiknya tetap aman dan nyaman untuk semua pemain.
+- Berkas sesi JSON disimpan sendiri oleh pengguna dan dibatasi maksimal 1 MB.
 - Fitur ini butuh Streamlit **≥ 1.39** (dukungan `key` pada container).
